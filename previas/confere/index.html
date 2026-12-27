@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123e36"><meta name="description" content="Conferência de envios e acompanhamento de devoluções.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex,nofollow"><title>Confere · Prévia com dados de exemplo</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script src="vendor/zxing.min.js" defer></script><script src="demo-data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<div class="pv-strip"><a href="../../index.html#projetos">← Voltar ao portfólio</a><span>Prévia · dados de exemplo · nada é salvo</span></div>
+<div class="shell">
+<aside class="sidebar">
+<a href="#home" class="brand"><span class="brand-icon">✓</span><span>confere<span class="brand-dot">.</span><small>ENVIOS & DEVOLUÇÕES</small></span></a>
+<div class="workspace"><span class="store-mark">S</span><div>Sua operação<small>Central de conferência</small></div><span class="online-dot"></span></div>
+<p class="nav-caption">DIA A DIA</p>
+<nav aria-label="Menu principal">
+<a href="#home" data-nav="home"><span class="nav-icon">⌂</span> Visão geral</a>
+<a href="#orders" data-nav="orders"><span class="nav-icon">▤</span> Pedidos <span id="nav-count" class="nav-count">0</span></a>
+<a href="#returns" data-nav="returns"><span class="nav-icon">↩</span> Devoluções</a>
+<a href="#settings" data-nav="settings"><span class="nav-icon">⚙</span> Configurações</a>
+</nav>
+<div class="sidebar-note"><span class="shield">✓</span><strong>Cada envio, uma evidência.</strong><p>Fotos e pedidos juntos, do preparo à devolução.</p></div>
+<div class="profile"><span id="avatar" class="avatar">C</span><div><strong id="user-name">Sua conta</strong><small id="user-role">Acesso à operação</small></div><button id="logout" class="icon-button" title="Reiniciar demonstração" aria-label="Reiniciar demonstração">↗</button></div>
+</aside>
+<div class="main-wrap"><div class="demo-banner"><strong>DEMONSTRAÇÃO</strong> Pedidos fictícios · Fotos só na memória desta aba. Recarregar apaga tudo.</div>
+<header class="topbar"><span>OPERAÇÃO <span class="slash">/</span> <strong id="breadcrumb">Visão geral</strong></span><div><span class="connection" id="connection">● Online</span><span class="today" id="today"></span></div></header>
+<main id="main" tabindex="-1"><div class="loading">Carregando sua operação…</div></main>
+<p class="pv-about"><strong>Sobre esta prévia.</strong> Ela roda só no seu navegador: nada é enviado e nada é salvo. Os pedidos e os nomes de produto são inventados. As telas, a busca, a câmera e a leitura de código são da versão de demonstração do próprio sistema. No lugar do servidor e do banco de dados há um simulador que guarda tudo na memória desta aba. Foram feitos só para esta prévia: a faixa do topo, o quadro “Sem câmera?” da tela inicial e o botão “Usar foto de exemplo”.</p>
+<footer class="footer">Confere · Envios e devoluções <span>Feito para conferir com tranquilidade.</span></footer>
+</div>
+</div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="login-dialog" aria-labelledby="login-title">
+<div class="login-brand">confere<span>.</span></div><p class="eyebrow">SUA OPERAÇÃO EM BOAS MÃOS</p><h2 id="login-title">Vamos conferir?</h2><p class="muted">Entre para acessar seus pedidos e comprovantes.</p>
+<form id="login-form"><label>E-mail<input name="email" type="email" autocomplete="username" required placeholder="voce@example.com"></label><label>Senha<input name="password" type="password" autocomplete="current-password" required placeholder="Sua senha"></label><p class="form-error" id="login-error" role="alert"></p><button class="button primary full" type="submit">Entrar na operação <span>→</span></button></form>
+</dialog>
+<dialog id="camera-dialog" class="camera-dialog" aria-labelledby="camera-title">
+<div class="dialog-head"><div><p class="eyebrow" id="camera-eyebrow">CONFERÊNCIA</p><h2 id="camera-title">Escanear pedido</h2></div><button class="icon-button close-camera" aria-label="Fechar câmera">✕</button></div>
+<p class="muted" id="camera-help">Aponte para o QR code ou código de barras da etiqueta.</p>
+<div class="viewfinder"><video id="camera-video" autoplay muted playsinline></video><img id="photo-preview" alt="Prévia da foto de teste" hidden><div id="scan-frame" class="scan-frame"><span></span></div></div>
+<p id="camera-message" class="camera-message" role="status"></p>
+<div class="camera-actions" id="camera-actions"></div>
+<p class="privacy-note">A foto fica temporariamente na memória desta página. Não é salva na galeria.</p>
+</dialog>
+</body></html>

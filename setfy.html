@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SETFY · Luiz Guilherme</title>
+<meta name="description" content="Plataforma de vídeo para afiliados, feita em equipe. Eu junto as versões do time e publico em produção.">
+<meta property="og:title" content="SETFY · Luiz Guilherme">
+<meta property="og:description" content="Plataforma de vídeo para afiliados, feita em equipe. Eu junto as versões do time e publico em produção.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guilhermeeig.github.io/setfy.html">
+<meta property="og:image" content="https://guilhermeeig.github.io/assets/setfy-full.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<noscript><style>.rv{opacity:1;transform:none}.line>span{transform:none;animation:none}</style></noscript>
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="index.html">Luiz Guilherme</a>
+  <div class="where">Campos do Jordão, SP<br>Desenvolvedor assistido por IA</div>
+  <nav><a href="index.html#trabalho">Trabalho</a><a href="index.html#projetos">Projetos</a><a href="index.html#formacao">Formação</a></nav>
+  <a class="cta" href="index.html#contato">Contato</a>
+</header>
+
+<main>
+<div class="case-hero wrap">
+  <div class="crumb"><a class="ul" href="index.html#trabalho">← Trabalho</a> &nbsp;/&nbsp; 04</div>
+  <h1><span class="line"><span>SETFY</span></span></h1>
+  <p class="lead rv">Plataforma de vídeo para afiliados, feita em equipe. Eu junto as versões do time e publico em produção.</p>
+  <a class="btn rv" href="https://setfyfactory.com" target="_blank" rel="noopener">Abrir setfyfactory.com ↗</a>
+  <div class="facts rv"><div><span>Papel</span>Integração, publicação e validação em produção</div><div><span>Stack</span>React 19, Vite, TypeScript, Supabase (Postgres, Auth, Edge Functions), Python no app de desktop</div><div><span>Situação</span>No ar</div><div><span>Endereço</span>setfyfactory.com</div></div>
+  <a class="shot rv" href="https://setfyfactory.com" target="_blank" rel="noopener" style="display:block"><img src="assets/setfy-full.jpg" alt="Página inicial pública (SETFY)" width="1280" height="800"></a>
+  <div class="numbers"><div class="rv"><b>66</b><span>funções de backend do time em produção; a publicação é feita por mim</span></div><div class="rv"><b>13 → 0</b><span>travamentos da página inicial nos testes, depois de achar a causa em uma regra de CSS</span></div><div class="rv"><b>60 de 60</b><span>anúncios com preço lidos no teste com uma loja real da Shopee</span></div></div>
+</div>
+
+<section class="wrap">
+  <div class="block rv" style="border-top:1px solid var(--line)"><h2>Contexto</h2><div class="body"><p>A SETFY é uma plataforma para afiliados e criadores de vídeo curto. Tem site, área do afiliado, painel de administração, backend e um app de desktop.</p><p>É um projeto em equipe. O time entrega os pacotes do produto. A minha parte é juntar esses pacotes com as correções locais, publicar e validar em produção.</p></div></div>
+  <div class="block rv"><h2>Minha parte</h2><div class="body"><ul><li><b>Publicação do site.</b> Criei o build estático usado para publicar o site.</li><li><b>Integração com a Shopee.</b> Conexão da loja por OAuth, leitura de preços dos anúncios (testada com uma loja real), leitura das conversões e painel de vendas por afiliado, separado por agência. A leitura de vendas foi testada com respostas simuladas.</li><li><b>Banco de produção com trava.</b> Cada script de SQL confere o estado esperado, recusa rodar duas vezes e é ensaiado em um banco local antes de ir para produção.</li><li><b>Instaladores.</b> Build e publicação dos instaladores de Windows e Linux do app de desktop, com conferência por SHA-256.</li></ul></div></div>
+  <div class="block rv"><h2>Decisões técnicas</h2><div class="body"><ul><li><b>Causa raiz antes da correção.</b> A página inicial travava. Medi com uma sonda e achei uma regra de CSS que custava cerca de 60 ms a cada mudança de estilo. Antes eram 13 travamentos em 13 testes. Depois, 0 em 16.</li><li><b>Banco de produção sem surpresa.</b> Um script de SQL que já rodou recusa rodar de novo. Antes de ir para produção, ele é ensaiado em um banco local no mesmo estado.</li><li><b>Vendas sem contar em dobro.</b> Cada pedido é identificado por marketplace, loja e número do pedido. Uma agência não enxerga os dados da outra.</li></ul></div></div>
+  <div class="block rv"><h2>Onde a IA entrou</h2><div class="body"><p>O produto é do time. No meu trabalho, uso agentes de IA (Claude e Codex) para escrever e revisar, e os commits locais levam a coautoria do Claude.</p><p>Eu dirijo o trabalho, confiro o resultado e executo os passos de produção: banco, funções e instaladores.</p></div></div>
+  <a class="next" href="atendimento.html"><small>Próximo trabalho</small><strong>Agente de atendimento →</strong></a>
+</section>
+</main>
+
+<section class="contact wrap" id="contato">
+  <div class="sec-head rv"><div class="label">Estágio ou vaga júnior<br>Remoto ou híbrido</div><h2>Contato</h2></div>
+  <div class="talk">
+    <span class="big rv">Vamos<br>conversar.</span>
+    <a class="round rv" href="mailto:luiz.guilherme2@aluno.ifsp.edu.br" data-magnetic><span>Enviar<br>e-mail</span></a>
+  </div>
+  <a class="mail rv" href="mailto:luiz.guilherme2@aluno.ifsp.edu.br">luiz.guilherme2@aluno.ifsp.edu.br</a>
+  <footer class="foot">
+    <div class="links"><a class="ul" href="https://www.linkedin.com/in/guilherme-vytacore/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="ul" href="https://github.com/GuilhermeeIG" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div>Campos do Jordão, SP · <span data-clock></span></div>
+    <div class="r">Remoto ou híbrido (São José dos Campos, Taubaté, Campinas ou São Paulo)</div>
+  </footer>
+</section>
+<script src="assets/main.js"></script>
+</body>
+</html>

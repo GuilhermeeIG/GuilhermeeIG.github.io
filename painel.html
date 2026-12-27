@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de afiliados · Luiz Guilherme</title>
+<meta name="description" content="Painel de metas e desempenho de afiliados, sincronizado com a Shopee a cada 30 minutos.">
+<meta property="og:title" content="Painel de afiliados · Luiz Guilherme">
+<meta property="og:description" content="Painel de metas e desempenho de afiliados, sincronizado com a Shopee a cada 30 minutos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guilhermeeig.github.io/painel.html">
+<meta property="og:image" content="https://guilhermeeig.github.io/assets/painel-full.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<noscript><style>.rv{opacity:1;transform:none}.line>span{transform:none;animation:none}</style></noscript>
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="index.html">Luiz Guilherme</a>
+  <div class="where">Campos do Jordão, SP<br>Desenvolvedor assistido por IA</div>
+  <nav><a href="index.html#trabalho">Trabalho</a><a href="index.html#projetos">Projetos</a><a href="index.html#formacao">Formação</a></nav>
+  <a class="cta" href="index.html#contato">Contato</a>
+</header>
+
+<main>
+<div class="case-hero wrap">
+  <div class="crumb"><a class="ul" href="index.html#trabalho">← Trabalho</a> &nbsp;/&nbsp; 03</div>
+  <h1><span class="line"><span>Painel de afiliados</span></span></h1>
+  <p class="lead rv">Painel de metas e desempenho de afiliados, sincronizado com a Shopee a cada 30 minutos.</p>
+  <a class="btn rv" href="https://afiliadosvytacore.com" target="_blank" rel="noopener">Abrir afiliadosvytacore.com ↗</a>
+  <div class="facts rv"><div><span>Papel</span>API, painel, testes e deploy</div><div><span>Stack</span>PHP 8.4, Laravel 13, MySQL 8, React 19, Tailwind CSS</div><div><span>Situação</span>No ar desde jul/2026, com login</div><div><span>Endereço</span>afiliadosvytacore.com</div></div>
+  <a class="shot rv" href="https://afiliadosvytacore.com" target="_blank" rel="noopener" style="display:block"><img src="assets/painel-full.jpg" alt="Tela inicial do sistema (Painel de afiliados), com dados de exemplo" width="1280" height="800"></a><p class="shot-cap rv">Tela capturada em ambiente local, com dados de exemplo. Não são dados do sistema em produção.</p>
+  <div class="numbers"><div class="rv"><b>539</b><span>conversões reais processadas na entrada em produção</span></div><div class="rv"><b>180+</b><span>testes PHPUnit rodando no GitHub Actions</span></div><div class="rv"><b>30 min</b><span>entre uma sincronização e a seguinte</span></div></div>
+</div>
+
+<section class="wrap telas-sec">
+  <div class="sec-head rv"><div class="label">Por dentro<br>Dados de exemplo</div><h2>Telas do sistema</h2></div>
+  <div class="telas">
+    <figure class="tela rv"><a href="assets/telas/painel/ranking.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/painel/ranking.jpg" alt="Ranking de afiliados: Pódio e tabela com pedidos, vendas e pontos, com a posição de quem está logado em destaque."></a><figcaption><strong>Ranking de afiliados</strong>Pódio e tabela com pedidos, vendas e pontos, com a posição de quem está logado em destaque.</figcaption></figure>
+    <figure class="tela rv"><a href="assets/telas/painel/niveis.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/painel/niveis.jpg" alt="Trilha de níveis: Cada nível mostra a meta de pedidos, o valor da recompensa e a situação dela."></a><figcaption><strong>Trilha de níveis</strong>Cada nível mostra a meta de pedidos, o valor da recompensa e a situação dela.</figcaption></figure>
+    <figure class="tela rv"><a href="assets/telas/painel/administrador.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/painel/administrador.jpg" alt="Visão do administrador: Vendas da rede, pedidos por situação, pendências que pedem ação e ranking."></a><figcaption><strong>Visão do administrador</strong>Vendas da rede, pedidos por situação, pendências que pedem ação e ranking.</figcaption></figure>
+    <figure class="tela rv"><a href="assets/telas/painel/afiliados.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/painel/afiliados.jpg" alt="Gestão de afiliados: Lista de afiliados com a situação do cadastro e botões para aprovar, suspender ou reativar."></a><figcaption><strong>Gestão de afiliados</strong>Lista de afiliados com a situação do cadastro e botões para aprovar, suspender ou reativar.</figcaption></figure>
+  </div>
+  
+  <p class="telas-nota rv">Interface real do sistema, rodando em ambiente local com API simulada e dados de exemplo. Nenhum dado de cliente aparece.</p>
+</section>
+
+<section class="wrap">
+  <div class="block rv" style="border-top:1px solid var(--line)"><h2>Contexto</h2><div class="body"><p>Afiliados divulgam produtos pela Shopee. O painel busca as conversões na API de afiliados da Shopee e mostra metas e desempenho.</p><p>Está em produção desde julho de 2026.</p></div></div>
+  <div class="block rv"><h2>O que eu construí</h2><div class="body"><ul><li><b>API REST.</b> Laravel 13 com autenticação Sanctum e MySQL 8.</li><li><b>Integração com a Shopee.</b> API de afiliados com OAuth e assinatura HMAC-SHA256.</li><li><b>Sincronização.</b> A cada 30 minutos, com lock e idempotência.</li><li><b>Painel.</b> SPA em React 19 com Tailwind CSS.</li></ul></div></div>
+  <div class="block rv"><h2>Decisões técnicas</h2><div class="body"><ul><li><b>Lock na sincronização.</b> Duas execuções não rodam ao mesmo tempo.</li><li><b>Idempotência.</b> Processar o mesmo período de novo não duplica conversões.</li><li><b>Testes no CI.</b> Mais de 180 testes PHPUnit rodam no GitHub Actions.</li></ul></div></div>
+  <div class="block rv"><h2>Onde a IA entrou</h2><div class="body"><p>Escrevi a API e o painel com o Claude Code. A arquitetura, a revisão, os testes e o deploy são responsabilidade minha.</p></div></div>
+  <a class="next" href="setfy.html"><small>Próximo trabalho</small><strong>SETFY →</strong></a>
+</section>
+</main>
+
+<section class="contact wrap" id="contato">
+  <div class="sec-head rv"><div class="label">Estágio ou vaga júnior<br>Remoto ou híbrido</div><h2>Contato</h2></div>
+  <div class="talk">
+    <span class="big rv">Vamos<br>conversar.</span>
+    <a class="round rv" href="mailto:luiz.guilherme2@aluno.ifsp.edu.br" data-magnetic><span>Enviar<br>e-mail</span></a>
+  </div>
+  <a class="mail rv" href="mailto:luiz.guilherme2@aluno.ifsp.edu.br">luiz.guilherme2@aluno.ifsp.edu.br</a>
+  <footer class="foot">
+    <div class="links"><a class="ul" href="https://www.linkedin.com/in/guilherme-vytacore/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="ul" href="https://github.com/GuilhermeeIG" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div>Campos do Jordão, SP · <span data-clock></span></div>
+    <div class="r">Remoto ou híbrido (São José dos Campos, Taubaté, Campinas ou São Paulo)</div>
+  </footer>
+</section>
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agente para pousadas · Luiz Guilherme</title>
+<meta name="description" content="Edição do agente de atendimento para pousadas: cotação de hospedagem, funil de reserva e análise de anúncios.">
+<meta property="og:title" content="Agente para pousadas · Luiz Guilherme">
+<meta property="og:description" content="Edição do agente de atendimento para pousadas: cotação de hospedagem, funil de reserva e análise de anúncios.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guilhermeeig.github.io/pousada.html">
+<meta property="og:image" content="https://guilhermeeig.github.io/assets/pousada-full.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<noscript><style>.rv{opacity:1;transform:none}.line>span{transform:none;animation:none}</style></noscript>
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="index.html">Luiz Guilherme</a>
+  <div class="where">Campos do Jordão, SP<br>Desenvolvedor assistido por IA</div>
+  <nav><a href="index.html#trabalho">Trabalho</a><a href="index.html#projetos">Projetos</a><a href="index.html#formacao">Formação</a></nav>
+  <a class="cta" href="index.html#contato">Contato</a>
+</header>
+
+<main>
+<div class="case-hero wrap">
+  <div class="crumb"><a class="ul" href="index.html#trabalho">← Trabalho</a> &nbsp;/&nbsp; 07</div>
+  <h1><span class="line"><span>Agente para pousadas</span></span></h1>
+  <p class="lead rv">Edição do agente de atendimento para pousadas: cotação de hospedagem, funil de reserva e análise de anúncios.</p>
+  <span class="btn rv" style="cursor:default">Demonstração com dados de exemplo</span>
+  <div class="facts rv"><div><span>Papel</span>Requisitos, regras de negócio e conferência na demonstração</div><div><span>Stack</span>Node.js 22, TypeScript, Express 5, SQLite, React 18, Docker</div><div><span>Situação</span>Demonstração com dados fictícios</div><div><span>Base</span>Agente de atendimento</div></div>
+  <div class="shot rv"><img src="assets/pousada-full.jpg" alt="Tela inicial do sistema (Agente para pousadas), com dados de exemplo" width="1280" height="800"></div><p class="shot-cap rv">Tela capturada em ambiente local, com dados de exemplo. Não são dados do sistema em produção.</p>
+  <div class="numbers"><div class="rv"><b>303</b><span>casos de teste automatizado desta edição</span></div><div class="rv"><b>7</b><span>migrações de banco novas sobre a base do agente</span></div><div class="rv"><b>5 + 1</b><span>agentes de IA analisam os anúncios: cinco especialistas e um orquestrador</span></div></div>
+</div>
+
+<section class="wrap telas-sec">
+  <div class="sec-head rv"><div class="label">Por dentro<br>Dados de exemplo</div><h2>Telas do sistema</h2></div>
+  <div class="telas">
+    <figure class="tela rv"><a href="assets/telas/pousada/kanban.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/pousada/kanban.jpg" alt="Kanban de reservas: Um cartão por hóspede em cada etapa da reserva, com o valor cotado."></a><figcaption><strong>Kanban de reservas</strong>Um cartão por hóspede em cada etapa da reserva, com o valor cotado.</figcaption></figure>
+    <figure class="tela rv"><a href="assets/telas/pousada/cotacao.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/pousada/cotacao.jpg" alt="Conversa com cotação: O valor foi calculado pelo sistema a partir das tarifas e da temporada cadastradas (alta temporada, 20% acima da tabela)."></a><figcaption><strong>Conversa com cotação</strong>O valor foi calculado pelo sistema a partir das tarifas e da temporada cadastradas (alta temporada, 20% acima da tabela).</figcaption></figure>
+    <figure class="tela rv"><a href="assets/telas/pousada/tarifas.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/pousada/tarifas.jpg" alt="Tarifas e acomodações: Diárias de semana e de fim de semana por acomodação, usadas no cálculo das cotações."></a><figcaption><strong>Tarifas e acomodações</strong>Diárias de semana e de fim de semana por acomodação, usadas no cálculo das cotações.</figcaption></figure>
+    <figure class="tela rv"><a href="assets/telas/pousada/robo.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1280" height="800" src="assets/telas/pousada/robo.jpg" alt="Robô de atendimento: Negociações de reserva por etapa, com cotações enviadas e reservas confirmadas."></a><figcaption><strong>Robô de atendimento</strong>Negociações de reserva por etapa, com cotações enviadas e reservas confirmadas.</figcaption></figure>
+  </div>
+  
+  <p class="telas-nota rv">Demonstração rodando em ambiente local, com uma pousada inventada. A IA e o WhatsApp estavam desligados; as conversas foram escritas para a demonstração. Nenhum dado de cliente aparece.</p>
+</section>
+
+<section class="wrap">
+  <div class="block rv" style="border-top:1px solid var(--line)"><h2>Contexto</h2><div class="body"><p>Pousadas recebem pedidos de cotação pelo WhatsApp. Esta edição responde com o preço tirado das tarifas da própria pousada e acompanha a conversa até a reserva.</p><p>Está em fase de demonstração, com dados de exemplo, e ainda não foi ligada a contas reais. As telas desta página são do sistema rodando em ambiente local, com uma pousada inventada.</p></div></div>
+  <div class="block rv"><h2>O que foi construído</h2><div class="body"><ul><li><b>Cotação de hospedagem.</b> Função pura que calcula diária de semana e de fim de semana, temporadas, pacote, mínimo de noites e hóspedes extras. A IA usa essa função como ferramenta.</li><li><b>Funil de reserva.</b> Avança por código, a partir de sinais da conversa, e não por decisão da IA.</li><li><b>Retomada automática.</b> Cotação sem resposta recebe um novo contato em 3 horas e em 20 horas, dentro da janela permitida pelo WhatsApp.</li><li><b>Configuração pela leitura do site.</b> Lê o site da pousada, extrai tarifas e informações com IA e deixa tudo como rascunho para aprovação.</li><li><b>Base de hóspedes.</b> Importação de planilha e disparos só para quem autorizou.</li><li><b>Anúncios.</b> Leitura dos anúncios da Meta, sem alterar a conta, com custo por reserva.</li></ul></div></div>
+  <div class="block rv"><h2>Decisões técnicas</h2><div class="body"><ul><li><b>A IA não inventa preço.</b> Um filtro bloqueia qualquer valor que não esteja nas tarifas ou em uma cotação daquela conversa. Promessa de vaga também é bloqueada.</li><li><b>Leitura de sites com proteção contra SSRF.</b> Impede que o sistema seja usado para acessar endereços internos: só HTTPS, endereços públicos conferidos antes da conexão e redirecionamentos seguidos um a um.</li><li><b>Envios que não se repetem.</b> Cada tentativa fica gravada. Uma queda no meio do envio não gera mensagem em dobro.</li><li><b>Pedido de exclusão respeitado.</b> Quem pede exclusão fica registrado só como um HMAC-SHA256, para não ser recriado em uma nova importação.</li></ul></div></div>
+  <div class="block rv"><h2>Onde a IA entrou</h2><div class="body"><p>Esta edição foi escrita com o Claude sobre a base do agente de atendimento.</p><p>Eu defini os requisitos e as regras de negócio e conferi o resultado na demonstração.</p></div></div>
+  <a class="next" href="loja.html"><small>Próximo trabalho</small><strong>Loja virtual →</strong></a>
+</section>
+</main>
+
+<section class="contact wrap" id="contato">
+  <div class="sec-head rv"><div class="label">Estágio ou vaga júnior<br>Remoto ou híbrido</div><h2>Contato</h2></div>
+  <div class="talk">
+    <span class="big rv">Vamos<br>conversar.</span>
+    <a class="round rv" href="mailto:luiz.guilherme2@aluno.ifsp.edu.br" data-magnetic><span>Enviar<br>e-mail</span></a>
+  </div>
+  <a class="mail rv" href="mailto:luiz.guilherme2@aluno.ifsp.edu.br">luiz.guilherme2@aluno.ifsp.edu.br</a>
+  <footer class="foot">
+    <div class="links"><a class="ul" href="https://www.linkedin.com/in/guilherme-vytacore/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="ul" href="https://github.com/GuilhermeeIG" target="_blank" rel="noopener">GitHub ↗</a></div>
+    <div>Campos do Jordão, SP · <span data-clock></span></div>
+    <div class="r">Remoto ou híbrido (São José dos Campos, Taubaté, Campinas ou São Paulo)</div>
+  </footer>
+</section>
+<script src="assets/main.js"></script>
+</body>
+</html>
