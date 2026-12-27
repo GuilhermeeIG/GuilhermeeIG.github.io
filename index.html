@@ -122,6 +122,7 @@
     <div class="item rv"><span class="year">09</span><h3>Shortify</h3><p>Editor de vídeos curtos para Windows que roda no próprio computador: transcreve o áudio offline, corta silêncios e grava as legendas. O motor tem etapas com checkpoint e retomada conferida por hash. Foram 13 versões empacotadas entre agosto e setembro de 2026, com 1.150 testes passando no último registro.<span class="stack">Python · faster-whisper · Silero VAD · FFmpeg</span></p><span class="kind">App de desktop</span></div>
     <div class="item rv"><span class="year">10</span><h3>Confere</h3><p>App web para conferir pedidos da Shopee com duas ou mais unidades. Lê QR code e código de barras pela câmera e guarda a foto da conferência com hash SHA-256. Foi publicado com login em outubro de 2026 e tem 103 checagens automatizadas. A ligação com a loja real ainda depende de autorização.<span class="stack">PHP · MySQL · JavaScript</span><a class="try" href="previas/confere/index.html">Abrir a demonstração →</a></p><span class="kind">App web</span></div>
     <div class="item rv"><span class="year">11</span><h3>Assistente de desktop</h3><p>Assistente para Windows em português, de uso pessoal e ainda em construção, com modelo de IA rodando no próprio computador. Os pedidos comuns são resolvidos por regras fixas, sem IA. No resto, o modelo só propõe a ação, e uma política em código decide entre permitir, pedir confirmação ou bloquear.<span class="stack">Python · Ollama · SQLite</span></p><span class="kind">Projeto pessoal</span></div>
+    <div class="item rv"><span class="year">12</span><h3>Assistente de voz com orquestração de agentes</h3><p>Adaptação, para uso pessoal, de um assistente de voz de código aberto (licença Apache 2.0), que passei para o português. O modelo principal é o Gemini. O reconhecimento de fala (Whisper) e os modelos de reserva, de visão e de revisão de código (Qwen 2.5 no Ollama) rodam no próprio computador. Escrevi com o Claude Code o módulo que orquestra agentes de código (Claude Code, Antigravity, Gemini CLI e Codex): um implementa, outro revisa só em leitura e o primeiro corrige. A adaptação tem 190 testes unitários, 63 deles desse módulo.<span class="stack">Python · Ollama · Whisper · Gemini</span></p><span class="kind">Projeto pessoal</span></div>
 </section>
 
 <div class="marquee tech rv" aria-hidden="true"><div class="track"><span>TypeScript · React · Node.js · Laravel · Python · MySQL · MongoDB · SQLite · Supabase · Cloudflare Workers · Docker · Claude API · FastAPI · Socket.io · GitHub Actions ·&nbsp;</span><span>TypeScript · React · Node.js · Laravel · Python · MySQL · MongoDB · SQLite · Supabase · Cloudflare Workers · Docker · Claude API · FastAPI · Socket.io · GitHub Actions ·&nbsp;</span></div></div>
@@ -131,8 +132,8 @@
     <p class="rv">A IA escreve código comigo. <span class="dim">Nos sistemas que eu construo, a arquitetura, a revisão, os testes e o que vai para o ar são responsabilidade minha.</span></p>
     <div class="steps rv">
       <div><i>01</i><b>Arquitetura</b>Decido como o sistema é dividido e onde ficam os dados.</div>
-      <div><i>02</i><b>Código com IA</b>Escrevo com o Claude Code, uma parte de cada vez.</div>
-      <div><i>03</i><b>Revisão e testes</b>Reviso e cubro com testes automatizados. Onde há CI, eles rodam antes de cada publicação.</div>
+      <div><i>02</i><b>Código com IA</b>Escrevo com o Claude Code, uma parte de cada vez. Em alguns projetos, em revezamento com o Codex, com passagem por escrito.</div>
+      <div><i>03</i><b>Revisão e testes</b>Uso agentes separados para implementar e para revisar, e cubro com testes automatizados. Onde há CI, eles rodam antes de cada publicação.</div>
       <div><i>04</i><b>Deploy</b>Publico e mantenho no ar.</div>
     </div>
   </div>

@@ -32,9 +32,9 @@
   <div class="crumb"><a class="ul" href="index.html#trabalho">← Trabalho</a> &nbsp;/&nbsp; 02</div>
   <h1><span class="line"><span>App web</span></span></h1>
   <p class="lead rv">Backend de um app com trilha diária, comunidade, chat em tempo real e assinatura.</p>
-  <a class="btn rv" href="https://app.vytacore.com.br" target="_blank" rel="noopener">Abrir app.vytacore.com.br ↗</a>
+  <span class="btn rv" style="cursor:default">No ar · acesso com login</span>
   <div class="facts rv"><div><span>Papel</span>Backend e integração com o front-end</div><div><span>Stack</span>Node.js, Express 5, TypeScript, MongoDB, Socket.io</div><div><span>Situação</span>No ar, com login</div><div><span>Endereço</span>app.vytacore.com.br</div></div>
-  <a class="shot rv" href="https://app.vytacore.com.br" target="_blank" rel="noopener" style="display:block"><img src="assets/app-full.jpg" alt="Três telas do app no celular, com dados de exemplo" width="1280" height="800"></a><p class="shot-cap rv">Tela capturada em ambiente local, com dados de exemplo. Não são dados do sistema em produção.</p>
+  <div class="shot rv"><img src="assets/app-full.jpg" alt="Três telas do app no celular, com dados de exemplo" width="1280" height="800"></div><p class="shot-cap rv">Tela capturada em ambiente local, com dados de exemplo. Não são dados do sistema em produção.</p>
   <div class="numbers"><div class="rv"><b>~170</b><span>endpoints na API</span></div><div class="rv"><b>70+</b><span>suítes de teste de ponta a ponta</span></div><div class="rv"><b>~40</b><span>endpoints de integração com o CRM de um parceiro</span></div></div>
 </div>
 
@@ -56,7 +56,7 @@
   <div class="block rv" style="border-top:1px solid var(--line)"><h2>Contexto</h2><div class="body"><p>O app tem contas de usuário, assinatura paga, chat em tempo real e uma integração com o CRM de um parceiro.</p><p>Eu cuido do backend: a API, os pagamentos, o chat e a integração.</p></div></div>
   <div class="block rv"><h2>O que eu construí</h2><div class="body"><ul><li><b>API REST.</b> Cerca de 170 endpoints em Node.js/Express 5 e TypeScript, com MongoDB.</li><li><b>Chat em tempo real.</b> Mensagens com Socket.io.</li><li><b>Assinaturas.</b> Cobrança recorrente com Asaas, com webhooks idempotentes.</li><li><b>API para o parceiro.</b> Cerca de 40 endpoints de integração com um CRM externo, assinados com HMAC e protegidos contra repetição.</li></ul></div></div>
   <div class="block rv"><h2>Decisões técnicas</h2><div class="body"><ul><li><b>Webhooks idempotentes.</b> O mesmo aviso de pagamento pode chegar mais de uma vez sem causar efeito em dobro.</li><li><b>Assinatura e proteção contra repetição.</b> Cada chamada do parceiro é assinada com HMAC, e uma chamada capturada não pode ser reenviada.</li><li><b>Testes de ponta a ponta.</b> Mais de 70 suítes de teste e2e.</li></ul></div></div>
-  <div class="block rv"><h2>Onde a IA entrou</h2><div class="body"><p>Escrevi o backend com o Claude Code. A arquitetura, a revisão e os testes são responsabilidade minha.</p><p>O front-end redesenhado foi feito por outra pessoa; eu fiz a integração dele com a API.</p></div></div>
+  <div class="block rv"><h2>Onde a IA entrou</h2><div class="body"><p>Escrevi o backend com o Claude Code. A arquitetura, a revisão e os testes são responsabilidade minha.</p><p>Em outubro de 2026, dividi o trabalho entre agentes em paralelo: um implementa, um segundo revisa sem editar o código e um terceiro aplica as correções confirmadas. Na auditoria de segurança, cada achado só foi aceito depois de passar por dois verificadores.</p><p>O front-end redesenhado foi feito por outra pessoa; eu fiz a integração dele com a API.</p></div></div>
   <a class="next" href="painel.html"><small>Próximo trabalho</small><strong>Painel de afiliados →</strong></a>
 </section>
 </main>
